@@ -36,3 +36,5 @@ Livros sobre Python https://es.wiktionary.org/wiki/removido
 Obrigado por visitar!
 
 Espero que este repositório seja útil para sua jornada de aprendizado em Python. Se tiver dúvidas ou sugestões, me contate.
+
+# Usando IDES Pythob
